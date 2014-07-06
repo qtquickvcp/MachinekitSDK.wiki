@@ -1,0 +1,1 @@
+This getting started will introduce you to Qt Creator and the Machinekit SDK.
