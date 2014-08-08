@@ -45,8 +45,9 @@ First you need [VirtualBox](https://www.virtualbox.org/) installed on your compu
 
 Download the VirtualBox appliance from here: [Machinekit QtQuickVcp and Machinetalk Preview](https://drive.google.com/folderview?id=0B-P7NDJ6kj3pYzUwMmJ1dVMwME0)
 
-Username: machinekit
-Password: machinekit
+**Username: machinekit**
+
+**Password: machinekit**
 
 The downloaded appliance is in the ova file format. Just click on it and it should automatically open in VirtualBox. When importing the appliance is finished please check the if the network adapter of the appliance is configured to "Bridged" mode. This is necessary for mDNS to work correctly.
 
