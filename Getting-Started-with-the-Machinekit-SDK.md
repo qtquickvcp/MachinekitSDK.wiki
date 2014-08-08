@@ -38,7 +38,7 @@ After you have built the MachinekitSDK you need to do the following steps (after
 
 Watch this video for a tutorial:
 
-[![MachinekitSDK after installing](http://img.youtube.com/vi/nyk7UUEUU/0.jpg)](http://www.youtube.com/watch?v=L-nyk7UUEUU)
+[![MachinekitSDK after installing](http://img.youtube.com/vi/L-nyk7UUEUU/0.jpg)](http://www.youtube.com/watch?v=L-nyk7UUEUU)
 
 # Using the Machinetalk Preview VirtualBox Image
 First you need [VirtualBox](https://www.virtualbox.org/) installed on your computer. If you want to use the VM for Android development (which I would not recommend) you may want to use VirtualBox and the Extension packs version from Oracle else you can use the open-source version of VirtualBox from you distro.
