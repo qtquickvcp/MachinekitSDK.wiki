@@ -12,7 +12,7 @@ For other distros follow these instructions:
 Download the Qt Creator sources. Replace the **version** with the Qt Creator version you have installed **e.g. v3.1.0**
 
     cd ~/bin
-    git clone https://git.gitorious.org/qt-creator/qt-creator.git
+    git clone https://github.com/qtproject/qt-creator.git
     cd qt-creator
     git checkout <version>
     
